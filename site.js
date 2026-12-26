@@ -1,4 +1,4 @@
-/* 鹊洛 Quallo · 官网脚本（IE9 标准，无动效） */
+/鹊洛 Quallo/
 (function () {
   'use strict';
 
